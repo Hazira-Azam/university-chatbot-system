@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+nltk
+SpeechRecognition
+pyttsx3
+PyAudio
+textblob
